@@ -1,40 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T16:16:09+00:00",
+  "generated_at": "2026-12-02T21:43:26+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-11-26",
-    "end": "2026-12-01"
+    "start": "2025-11-27",
+    "end": "2026-12-02"
   },
   "summary": {
     "active_days": 339,
     "activities": 595,
-    "hours": 356.9,
-    "distance_km": 1572.7,
+    "hours": 357.0,
+    "distance_km": 1571.5,
     "elevation_m": 4104,
     "activity_types": {
       "Cycling": 10,
-      "Hiking & Walking": 46,
+      "Hiking & Walking": 45,
       "Running": 292,
       "StairStepper": 10,
-      "Strength": 237
+      "Strength": 238
     }
   },
   "days": [
-    {
-      "date": "2025-11-26",
-      "activities": 1,
-      "minutes": 22,
-      "distance_km": 1.2,
-      "elevation_m": 0,
-      "load": 2.0,
-      "level": 1,
-      "types": {
-        "Hiking & Walking": 1
-      }
-    },
     {
       "date": "2025-11-28",
       "activities": 1,
@@ -4318,6 +4306,18 @@
       "level": 2,
       "types": {
         "StairStepper": 1,
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "activities": 1,
+      "minutes": 31,
+      "distance_km": 0.0,
+      "elevation_m": 0,
+      "load": 4.0,
+      "level": 1,
+      "types": {
         "Strength": 1
       }
     }
