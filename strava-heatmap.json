@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:49:15+00:00",
+  "generated_at": "2026-12-07T08:34:55+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-01",
-    "end": "2026-12-06"
+    "start": "2025-12-02",
+    "end": "2026-12-07"
   },
   "summary": {
     "active_days": 340,
     "activities": 600,
-    "hours": 359.9,
-    "distance_km": 1579.2,
+    "hours": 359.7,
+    "distance_km": 1576.4,
     "elevation_m": 4081,
     "activity_types": {
       "Cycling": 10,
@@ -23,19 +23,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-12-01",
-      "activities": 2,
-      "minutes": 76,
-      "distance_km": 7.0,
-      "elevation_m": 0,
-      "load": 63.0,
-      "level": 3,
-      "types": {
-        "Running": 1,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-02",
       "activities": 3,
@@ -855,7 +842,7 @@
       "distance_km": 9.2,
       "elevation_m": 31,
       "load": 51.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Hiking & Walking": 1,
         "Running": 1
@@ -930,7 +917,7 @@
       "distance_km": 5.1,
       "elevation_m": 0,
       "load": 51.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2209,7 +2196,7 @@
       "distance_km": 5.1,
       "elevation_m": 10,
       "load": 51.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -3309,7 +3296,7 @@
       "distance_km": 4.4,
       "elevation_m": 14,
       "load": 51.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Hiking & Walking": 1,
         "Running": 1,
@@ -4150,7 +4137,7 @@
       "distance_km": 0.0,
       "elevation_m": 0,
       "load": 51.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "StairStepper": 1,
         "Strength": 1
@@ -4334,6 +4321,19 @@
       "level": 2,
       "types": {
         "StairStepper": 1,
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "activities": 2,
+      "minutes": 66,
+      "distance_km": 4.3,
+      "elevation_m": 0,
+      "load": 47.0,
+      "level": 2,
+      "types": {
+        "Running": 1,
         "Strength": 1
       }
     }
