@@ -1,41 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:01:15+00:00",
+  "generated_at": "2026-12-09T11:41:46+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-03",
-    "end": "2026-12-08"
+    "start": "2025-12-04",
+    "end": "2026-12-09"
   },
   "summary": {
     "active_days": 340,
-    "activities": 598,
-    "hours": 359.1,
-    "distance_km": 1568.9,
+    "activities": 599,
+    "hours": 359.2,
+    "distance_km": 1566.6,
     "elevation_m": 4081,
     "activity_types": {
       "Cycling": 10,
       "Hiking & Walking": 43,
       "Running": 293,
-      "StairStepper": 11,
+      "StairStepper": 12,
       "Strength": 241
     }
   },
   "days": [
-    {
-      "date": "2025-12-03",
-      "activities": 2,
-      "minutes": 69,
-      "distance_km": 5.3,
-      "elevation_m": 0,
-      "load": 75.0,
-      "level": 3,
-      "types": {
-        "Running": 1,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-05",
       "activities": 3,
@@ -3615,7 +3602,7 @@
       "distance_km": 3.7,
       "elevation_m": 18,
       "load": 50.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Running": 1
       }
@@ -4326,13 +4313,27 @@
     },
     {
       "date": "2026-12-07",
-      "activities": 1,
-      "minutes": 41,
-      "distance_km": 0.0,
+      "activities": 2,
+      "minutes": 58,
+      "distance_km": 3.0,
       "elevation_m": 0,
-      "load": 5.0,
+      "load": 19.0,
       "level": 1,
       "types": {
+        "Running": 1,
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "activities": 2,
+      "minutes": 55,
+      "distance_km": 0.0,
+      "elevation_m": 0,
+      "load": 21.0,
+      "level": 1,
+      "types": {
+        "StairStepper": 1,
         "Strength": 1
       }
     }
