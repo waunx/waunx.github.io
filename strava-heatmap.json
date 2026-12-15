@@ -1,41 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T14:31:05+00:00",
+  "generated_at": "2026-12-15T19:39:24+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-09",
-    "end": "2026-12-14"
+    "start": "2025-12-10",
+    "end": "2026-12-15"
   },
   "summary": {
-    "active_days": 342,
-    "activities": 605,
-    "hours": 362.2,
-    "distance_km": 1559.0,
+    "active_days": 341,
+    "activities": 602,
+    "hours": 360.9,
+    "distance_km": 1552.0,
     "elevation_m": 4081,
     "activity_types": {
       "Cycling": 10,
       "Hiking & Walking": 43,
-      "Running": 293,
+      "Running": 291,
       "StairStepper": 13,
-      "Strength": 246
+      "Strength": 245
     }
   },
   "days": [
-    {
-      "date": "2025-12-09",
-      "activities": 3,
-      "minutes": 81,
-      "distance_km": 7.0,
-      "elevation_m": 0,
-      "load": 46.0,
-      "level": 2,
-      "types": {
-        "Running": 2,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-10",
       "activities": 2,
@@ -932,7 +919,7 @@
       "distance_km": 6.8,
       "elevation_m": 60,
       "load": 48.0,
-      "level": 3,
+      "level": 2,
       "types": {
         "Hiking & Walking": 2,
         "Running": 1,
@@ -1680,7 +1667,7 @@
       "distance_km": 3.8,
       "elevation_m": 9,
       "load": 76.0,
-      "level": 4,
+      "level": 3,
       "types": {
         "Running": 1
       }
@@ -2490,7 +2477,7 @@
       "distance_km": 7.7,
       "elevation_m": 18,
       "load": 48.0,
-      "level": 3,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -3183,7 +3170,7 @@
       "distance_km": 3.6,
       "elevation_m": 9,
       "load": 76.0,
-      "level": 4,
+      "level": 3,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -3462,7 +3449,7 @@
       "distance_km": 3.6,
       "elevation_m": 15,
       "load": 76.0,
-      "level": 4,
+      "level": 3,
       "types": {
         "Running": 1
       }
@@ -4037,7 +4024,7 @@
       "distance_km": 3.8,
       "elevation_m": 10,
       "load": 76.0,
-      "level": 4,
+      "level": 3,
       "types": {
         "Running": 1
       }
