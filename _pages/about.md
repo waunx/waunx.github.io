@@ -45,6 +45,7 @@ Beyond research, I am passionate about fitness and enjoy running and strength tr
 
 <div class="news-list" markdown="1">
 
+- ***2026.12***: &nbsp;🎉🎉 Two of my papers were accepted at **ICLR 2027**: one on [reducing excess length in LLM responses](https://arxiv.org/abs/2609.38854) (co-first author) and one on [restoring LLM plasticity after SFT](https://arxiv.org/abs/2606.09932)!
 - ***2026.09***: &nbsp;🎉🎉 One paper about training-inference mismatch in LLMs got accepted at **NeurIPS 2026** (co-first author)!
 - <span class="primary-gradient-text">***2026.07***:</span> &nbsp;🎉🎉 <span class="primary-gradient-text">I joined **ByteDance Seed Robotics** as an **AI Researcher**, working on the full pipeline of robot use agents and RL post-training of VLMs for robotic manipulation tasks!</span>
 - <span class="primary-gradient-text">***2026.06***:</span> &nbsp;🎉🎉 <span class="primary-gradient-text">I received the **Sun Youxian Academician Scholarship** (with **only 5 Ph.D. recipients university-wide** and a scholarship of **RMB 30,000**)!</span>
@@ -67,6 +68,28 @@ Beyond research, I am passionate about fitness and enjoy running and strength tr
 
 ## Spotlight Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/LSD-results.png' alt="LSD reduces response-length growth and the length-scaling tax on easy queries compared with RL." width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Mitigating the Length-Scaling Tax with Online Distillation](https://arxiv.org/abs/2609.38854)
+
+**Xu Wan\*(co-first author)**, Wenyue Xu\*, Shengjie Zhao, Mingyang Sun
+
+- Length Self-Distillation (LSD) reduces unnecessary response-length growth on easy queries during language model RL post-training.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/Rejuvenation-overview.png' alt="Rejuvenation restores model plasticity after extensive supervised fine-tuning while preserving learned skills." width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[When RL Fails after SFT: Rejuvenating Model Plasticity for Robust SFT-to-RL Handoff](https://arxiv.org/abs/2606.09932)
+
+Runze Liu\*, Jiashun Liu\*, **Xu Wan**, Yuqian Fu, Ling Pan
+
+- Rejuvenation combines model merging with selective neuron resets to help LLMs learn from RL again after extensive supervised fine-tuning.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/EA-Bench-figure2.png' alt="EA-Bench Figure 2: an example task dependency graph and two-stage condition screening with AI and expert checks." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -78,14 +101,14 @@ Wenyue Xu\*, **Xu Wan\*(co-first author)**, Shenjie Zhao
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/LSD-results.png' alt="LSD reduces response-length growth and the length-scaling tax on easy queries compared with RL." width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/DCMDP-overview.png' alt="Standard RL and DCMDP take different paths when the training and inference policies diverge." width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Mitigating the Length-Scaling Tax with Online Distillation](https://arxiv.org/abs/2609.38854)
+[Reformulate LLM Reinforcement Learning for Efficient Training under Black-box Discrepancy](https://arxiv.org/abs/2606.08779)
 
-**Xu Wan\*(co-first author)**, Wenyue Xu\*, Shengjie Zhao, Mingyang Sun
+Jiashun Liu\*, Runze Liu\*, **Xu Wan\*(co-first author)**, Jing Liang\*, Hongyao Tang, Ling Pan†
 
-- Length Self-Distillation (LSD) reduces unnecessary response-length growth on easy queries during language model RL post-training.
+- DCMDP lets the training policy explore while keeping its divergence from the inference policy within a tolerance range.
 </div>
 </div>
 
@@ -174,10 +197,15 @@ Chao Shen*, Zihan Guo*, **Xu Wan*(co-first author)**, Zhenghao Yang, Yifan Zhang
 
 \* denotes co-first authors; \# and † denote corresponding authors.
 
+### 2027
+<ul>
+  <li><a href="https://arxiv.org/abs/2609.38854">Mitigating the Length-Scaling Tax with Online Distillation</a>, <strong>Xu Wan*</strong>, Wenyue Xu*, Shengjie Zhao, Mingyang Sun, <strong>ICLR 2027</strong></li>
+  <li><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=NhsHZZwAAAAJ&amp;sortby=pubdate&amp;citation_for_view=NhsHZZwAAAAJ:3fE2CSJIrl8C">When RL Fails after SFT: Rejuvenating Model Plasticity for Robust SFT-to-RL Handoff</a>, Runze Liu*, Jiashun Liu*, <strong>Xu Wan</strong>, Yuqian Fu, Ling Pan, <strong>ICLR 2027</strong></li>
+</ul>
+
 ### 2026
 <ul>
   <li><a href="https://arxiv.org/html/2611.28846v1">EA-Bench: Measuring Information and Action Efficiency under Imperfect Instructions</a>, Wenyue Xu*, <strong>Xu Wan*</strong>, Shenjie Zhao, <strong>Preprint 2026</strong> <a href="https://github.com/waunx/EA-Bench">[Code]</a></li>
-  <li><a href="https://arxiv.org/abs/2609.38854">Mitigating the Length-Scaling Tax with Online Distillation</a>, <strong>Xu Wan*</strong>, Wenyue Xu*, Shengjie Zhao, Mingyang Sun, <strong>Preprint 2026</strong></li>
   <li><a href="https://arxiv.org/abs/2606.08779">Reformulate LLM Reinforcement Learning for Efficient Training under Black-box Discrepancy</a>, Jiashun Liu*, Runze Liu*, <strong>Xu Wan*</strong>, Jing Liang*, Hongyao Tang, Ling Pan†, <strong>NeurIPS 2026</strong></li>
 
   <li><a href="https://arxiv.org/abs/2606.03092">The Shadow Price of Reasoning: Economic Perspective on Optimal Budget Allocation for LLMs</a>, <strong>Xu Wan*</strong>, SpeedZhu*, Jiawei Cai, Guang Chen, Ximing Huang, Wiggin Zhou, Mingyang Sun,<strong>ICML 2026</strong> <a href="https://github.com/waunx/CLEAR">[Code]</a> </li>
