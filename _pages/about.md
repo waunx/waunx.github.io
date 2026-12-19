@@ -73,7 +73,7 @@ Beyond research, I am passionate about fitness and enjoy running and strength tr
 
 [Mitigating the Length-Scaling Tax with Online Distillation](https://arxiv.org/abs/2609.38854)
 
-**Xu Wan (first author)**, Wenyue Xu, Shengjie Zhao, Mingyang Sun
+**Xu Wan**, Wenyue Xu, Shengjie Zhao, Mingyang Sun
 
 - Length Self-Distillation (LSD) reduces unnecessary response-length growth on easy queries during language model RL post-training.
 </div>
@@ -199,7 +199,7 @@ Chao Shen*, Zihan Guo*, **Xu Wan*(co-first author)**, Zhenghao Yang, Yifan Zhang
 
 ### 2027
 <ul>
-  <li><a href="https://arxiv.org/abs/2609.38854">Mitigating the Length-Scaling Tax with Online Distillation</a>, <strong>Xu Wan (first author)</strong>, Wenyue Xu, Shengjie Zhao, Mingyang Sun, <strong>ICLR 2027</strong></li>
+  <li><a href="https://arxiv.org/abs/2609.38854">Mitigating the Length-Scaling Tax with Online Distillation</a>, <strong>Xu Wan</strong>, Wenyue Xu, Shengjie Zhao, Mingyang Sun, <strong>ICLR 2027</strong></li>
   <li><a href="https://scholar.google.com.hk/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=NhsHZZwAAAAJ&amp;sortby=pubdate&amp;citation_for_view=NhsHZZwAAAAJ:3fE2CSJIrl8C">When RL Fails after SFT: Rejuvenating Model Plasticity for Robust SFT-to-RL Handoff</a>, Runze Liu*, Jiashun Liu*, <strong>Xu Wan</strong>, Yuqian Fu, Ling Pan, <strong>ICLR 2027</strong></li>
 </ul>
 
