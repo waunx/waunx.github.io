@@ -1,41 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T05:54:26+00:00",
+  "generated_at": "2026-12-22T06:51:28+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-16",
-    "end": "2026-12-21"
+    "start": "2025-12-17",
+    "end": "2026-12-22"
   },
   "summary": {
     "active_days": 340,
-    "activities": 594,
-    "hours": 358.6,
-    "distance_km": 1521.5,
+    "activities": 593,
+    "hours": 358.0,
+    "distance_km": 1516.3,
     "elevation_m": 3850,
     "activity_types": {
       "Cycling": 10,
       "Hiking & Walking": 42,
-      "Running": 282,
+      "Running": 281,
       "StairStepper": 15,
       "Strength": 245
     }
   },
   "days": [
-    {
-      "date": "2025-12-16",
-      "activities": 2,
-      "minutes": 71,
-      "distance_km": 5.3,
-      "elevation_m": 0,
-      "load": 44.0,
-      "level": 2,
-      "types": {
-        "Running": 1,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-17",
       "activities": 2,
@@ -183,7 +170,7 @@
       "distance_km": 3.0,
       "elevation_m": 0,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -1716,7 +1703,7 @@
       "distance_km": 7.0,
       "elevation_m": 16,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -1942,7 +1929,7 @@
       "distance_km": 5.1,
       "elevation_m": 21,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2220,7 +2207,7 @@
       "distance_km": 5.0,
       "elevation_m": 15,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2461,7 +2448,7 @@
       "distance_km": 4.1,
       "elevation_m": 0,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2562,7 +2549,7 @@
       "distance_km": 4.0,
       "elevation_m": 10,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2749,7 +2736,7 @@
       "distance_km": 5.0,
       "elevation_m": 11,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -3563,7 +3550,7 @@
       "distance_km": 3.7,
       "elevation_m": 9,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -4281,7 +4268,7 @@
       "distance_km": 4.0,
       "elevation_m": 0,
       "load": 26.0,
-      "level": 1,
+      "level": 2,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -4333,6 +4320,18 @@
       "distance_km": 0.0,
       "elevation_m": 0,
       "load": 7.0,
+      "level": 1,
+      "types": {
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "activities": 1,
+      "minutes": 36,
+      "distance_km": 0.0,
+      "elevation_m": 0,
+      "load": 5.0,
       "level": 1,
       "types": {
         "Strength": 1
