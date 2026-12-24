@@ -1,42 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:15:47+00:00",
+  "generated_at": "2026-12-24T06:23:46+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-18",
-    "end": "2026-12-23"
+    "start": "2025-12-19",
+    "end": "2026-12-24"
   },
   "summary": {
     "active_days": 340,
-    "activities": 592,
-    "hours": 357.3,
-    "distance_km": 1514.2,
+    "activities": 593,
+    "hours": 357.4,
+    "distance_km": 1516.5,
     "elevation_m": 3850,
     "activity_types": {
       "Cycling": 10,
-      "Hiking & Walking": 41,
-      "Running": 281,
+      "Hiking & Walking": 40,
+      "Running": 283,
       "StairStepper": 15,
       "Strength": 245
     }
   },
   "days": [
-    {
-      "date": "2025-12-18",
-      "activities": 3,
-      "minutes": 81,
-      "distance_km": 7.9,
-      "elevation_m": 0,
-      "load": 86.0,
-      "level": 4,
-      "types": {
-        "Hiking & Walking": 1,
-        "Running": 1,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-19",
       "activities": 1,
@@ -4302,13 +4288,14 @@
     },
     {
       "date": "2026-12-20",
-      "activities": 1,
-      "minutes": 47,
-      "distance_km": 0.0,
+      "activities": 2,
+      "minutes": 64,
+      "distance_km": 3.4,
       "elevation_m": 0,
-      "load": 7.0,
-      "level": 1,
+      "load": 60.0,
+      "level": 3,
       "types": {
+        "Running": 1,
         "Strength": 1
       }
     },
@@ -4326,13 +4313,27 @@
     },
     {
       "date": "2026-12-22",
-      "activities": 1,
-      "minutes": 35,
-      "distance_km": 0.0,
+      "activities": 2,
+      "minutes": 53,
+      "distance_km": 3.4,
       "elevation_m": 0,
-      "load": 5.0,
+      "load": 15.0,
       "level": 1,
       "types": {
+        "Running": 1,
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "activities": 2,
+      "minutes": 56,
+      "distance_km": 3.4,
+      "elevation_m": 0,
+      "load": 18.0,
+      "level": 1,
+      "types": {
+        "Running": 1,
         "Strength": 1
       }
     }
