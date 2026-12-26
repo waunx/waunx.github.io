@@ -1,40 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:27:46+00:00",
+  "generated_at": "2026-12-26T06:14:25+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-20",
-    "end": "2026-12-25"
+    "start": "2025-12-21",
+    "end": "2026-12-26"
   },
   "summary": {
     "active_days": 340,
-    "activities": 593,
-    "hours": 356.8,
-    "distance_km": 1516.5,
-    "elevation_m": 3850,
+    "activities": 594,
+    "hours": 357.2,
+    "distance_km": 1509.5,
+    "elevation_m": 3835,
     "activity_types": {
       "Cycling": 10,
       "Hiking & Walking": 40,
-      "Running": 283,
-      "StairStepper": 16,
-      "Strength": 244
+      "Running": 282,
+      "StairStepper": 17,
+      "Strength": 245
     }
   },
   "days": [
-    {
-      "date": "2025-12-20",
-      "activities": 1,
-      "minutes": 35,
-      "distance_km": 7.0,
-      "elevation_m": 15,
-      "load": 106.0,
-      "level": 4,
-      "types": {
-        "Running": 1
-      }
-    },
     {
       "date": "2025-12-21",
       "activities": 2,
@@ -2206,7 +2194,7 @@
       "distance_km": 4.9,
       "elevation_m": 11,
       "load": 75.0,
-      "level": 3,
+      "level": 4,
       "types": {
         "Running": 1
       }
@@ -3230,7 +3218,7 @@
       "distance_km": 3.6,
       "elevation_m": 5,
       "load": 75.0,
-      "level": 3,
+      "level": 4,
       "types": {
         "Running": 1
       }
@@ -3704,7 +3692,7 @@
       "distance_km": 3.7,
       "elevation_m": 10,
       "load": 75.0,
-      "level": 3,
+      "level": 4,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -4335,6 +4323,19 @@
       "level": 1,
       "types": {
         "StairStepper": 1
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "activities": 2,
+      "minutes": 62,
+      "distance_km": 0.0,
+      "elevation_m": 0,
+      "load": 32.0,
+      "level": 2,
+      "types": {
+        "StairStepper": 1,
+        "Strength": 1
       }
     }
   ]
