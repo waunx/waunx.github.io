@@ -1,41 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T06:57:15+00:00",
+  "generated_at": "2026-12-29T07:24:26+00:00",
   "source": "Strava API",
   "metric": "Relative daily training load; Strava Relative Effort when available, otherwise moving time.",
   "privacy": "Daily aggregates only; no routes, coordinates, names, timestamps, or activity IDs.",
   "window": {
-    "start": "2025-12-23",
-    "end": "2026-12-28"
+    "start": "2025-12-24",
+    "end": "2026-12-29"
   },
   "summary": {
     "active_days": 340,
-    "activities": 593,
-    "hours": 356.2,
-    "distance_km": 1498.5,
+    "activities": 592,
+    "hours": 355.9,
+    "distance_km": 1491.5,
     "elevation_m": 3835,
     "activity_types": {
       "Cycling": 10,
       "Hiking & Walking": 39,
-      "Running": 281,
-      "StairStepper": 18,
+      "Running": 279,
+      "StairStepper": 19,
       "Strength": 245
     }
   },
   "days": [
-    {
-      "date": "2025-12-23",
-      "activities": 3,
-      "minutes": 74,
-      "distance_km": 7.0,
-      "elevation_m": 0,
-      "load": 83.0,
-      "level": 4,
-      "types": {
-        "Running": 2,
-        "Strength": 1
-      }
-    },
     {
       "date": "2025-12-25",
       "activities": 1,
@@ -358,7 +345,7 @@
       "distance_km": 5.3,
       "elevation_m": 0,
       "load": 45.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Running": 1,
         "Strength": 1
@@ -2937,7 +2924,7 @@
       "distance_km": 3.7,
       "elevation_m": 11,
       "load": 45.0,
-      "level": 2,
+      "level": 3,
       "types": {
         "Running": 1
       }
@@ -4332,6 +4319,19 @@
       "elevation_m": 0,
       "load": 31.0,
       "level": 2,
+      "types": {
+        "StairStepper": 1,
+        "Strength": 1
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "activities": 2,
+      "minutes": 55,
+      "distance_km": 0.0,
+      "elevation_m": 0,
+      "load": 20.0,
+      "level": 1,
       "types": {
         "StairStepper": 1,
         "Strength": 1
